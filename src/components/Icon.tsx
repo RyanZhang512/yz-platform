@@ -1,3 +1,5 @@
+import React from "react";
+
 type IconName =
   | "id-card"
   | "scan"
@@ -21,7 +23,7 @@ type IconName =
   | "clipboard"
   | "search";
 
-const icons: Record<IconName, JSX.Element> = {
+const icons: Record<IconName, React.ReactElement> = {
   "id-card": (
     <path
       d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5zM8 9.5h4M8 13.5h6m4-4.2a2.3 2.3 0 1 1-4.6 0 2.3 2.3 0 0 1 4.6 0z"
