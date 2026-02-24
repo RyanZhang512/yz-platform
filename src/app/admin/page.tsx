@@ -149,7 +149,7 @@ export default function AdminPage() {
           <div className="rounded-2xl border border-[var(--accent-3)]/20 bg-[var(--accent-3)]/5 p-4">
             <p className="font-semibold text-[var(--accent-3)]">
               <Icon
-                name="info"
+                name="clipboard"
                 className="mr-2 inline-block h-4 w-4"
               />
               管理员权限说明
